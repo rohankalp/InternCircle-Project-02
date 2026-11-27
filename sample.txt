@@ -1,0 +1,4 @@
+Python is a useful programming language. Python helps beginners learn programming step by step.
+A program can take input, process information, and show output. A good program is easy to read.
+Learning Python takes practice. Practice helps a learner understand loops, functions, and dictionaries.
+This small text file is included to test the word counter. The word counter counts words and shows the most common words.

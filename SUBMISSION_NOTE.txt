@@ -1,0 +1,9 @@
+Project 02: Number Guessing Game & Word Counter
+
+For this project, I made a Python program with a main menu. It has a number guessing game and a word counter.
+
+In the guessing game, the computer selects a random number from 1 to 100. The player gets 5 attempts. The score starts from 100 and 10 points are reduced for each wrong guess. The program also shows whether the guess is too high or too low. The player can play again, and the best score is kept until the program is closed.
+
+The word counter reads a text file using UTF-8. It changes the text to lowercase, removes punctuation, counts the words, and displays the total words, unique words, and the 10 most common words. I have included sample.txt so the word counter can be tried directly. Common words like "the" and "and" can appear in the top results because all words are counted.
+
+To run the project, open the folder in a terminal and use: python3 main.py
